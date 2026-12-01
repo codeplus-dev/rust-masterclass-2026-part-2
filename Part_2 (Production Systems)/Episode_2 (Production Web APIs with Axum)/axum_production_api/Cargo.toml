@@ -1,0 +1,11 @@
+[package]
+name = "axum_production_api"
+version = "0.1.0"
+edition = "2021"
+authors = ["Code Plus <codeplusdev@youtube.com>"]
+description = "Rust Masterclass Part 2: Episode 2 - Production Web APIs with Axum Framework"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }

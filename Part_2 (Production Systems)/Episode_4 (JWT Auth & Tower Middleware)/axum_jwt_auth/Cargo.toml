@@ -1,0 +1,14 @@
+[package]
+name = "axum_jwt_auth"
+version = "0.1.0"
+edition = "2021"
+authors = ["Code Plus <codeplusdev@youtube.com>"]
+description = "Rust Masterclass Part 2: Episode 4 - JWT Authentication & Custom Axum Middleware"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+jsonwebtoken = "9"
+argon2 = { version = "0.5", features = ["std"] }
+chrono = "0.4"

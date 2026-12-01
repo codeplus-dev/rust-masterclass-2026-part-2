@@ -1,0 +1,9 @@
+[package]
+name = "async_foundations"
+version = "0.1.0"
+edition = "2021"
+authors = ["Code Plus <codeplusdev@youtube.com>"]
+description = "Rust Masterclass Part 2: Episode 1 - Async Rust & Tokio Runtime Foundations"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
